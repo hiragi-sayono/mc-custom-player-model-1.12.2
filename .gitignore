@@ -1,0 +1,78 @@
+# =============================================================================
+# Minecraft Forge MOD - .gitignore
+# =============================================================================
+
+# ---- Eclipse ----
+bin/
+*.launch
+.settings/
+.metadata/
+.classpath
+.project
+eclipse/
+
+# ---- IntelliJ IDEA ----
+out/
+*.ipr
+*.iws
+*.iml
+.idea/
+
+# ---- VSCode ----
+.vscode/
+
+# ---- Gradle ----
+build/
+.gradle/
+gradle-app.setting
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# ---- Forge MDK サンプル残骸 ----
+forge*changelog.txt
+changelog.txt
+README.txt
+CREDITS.txt
+LICENSE-Paulscode*.txt
+run/
+
+# ---- AI 開発用コンテキスト (内部用) ----
+CLAUDE.md
+GPT.md
+AGENTS.md
+PROJECT_SPEC.md
+
+# ---- 空ファイル ----
+更新履歴.md
+
+# ---- Java ----
+*.class
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- ログ ----
+logs/
+*.log
+
+# ---- Claude Code 内部ファイル ----
+.claude/
+
+# ---- 環境依存ファイル ----
+local.properties
+
+# ---- 旧パッケージ残骸 (空フォルダ) ----
+src/main/java/com/
+
+# ---- テスト用モデル・テクスチャ (容量大) ----
+*.pmx
+*.vrm
+*.vmd
+*.glb
+*.gltf
+*.obj
+*.mtl
+*.fbx
+run/custommodelmod/

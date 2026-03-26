@@ -1,0 +1,15 @@
+[
+  {
+    "modid": "custommodelmod",
+    "name": "Custom Player Model",
+    "description": "OBJ/glTFモデルでプレイヤーの見た目を差し替えるMOD",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "https://github.com/hiragi-sayono/mc-custom-player-model-1.12.2",
+    "authorList": ["hiragi-sayono"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": ["forge"]
+  }
+]
