@@ -1,0 +1,23 @@
+v1.0.0
+
+GPU スキニング Phase 2
+GpuSkinningRendererの完全リライト
+フル Toon フラグメントシェーダー実装（CPU パスとの描画一致）
+GPU スキニング対応アウトライン（palette / texture 両対応）
+VBO インフラ整備（64 bytes/vertex インターリーブ + IBO + 動的モルフ VBO）
+CustomPlayerRendererのレンダーループ書き換え
+メッシュ単位の GPU/CPU 判定（SDEF 混在モデルのハイブリッド対応）
+2-pass 描画（GPU サブパス + CPU SDEF フォールバックパス）
+ToonShaderManagerにapplyToonUniforms、applyOutlineUniforms共有メソッド追加
+
+VRM マテリアル対応
+ModelData.MeshにdoubleSided、alphaMode、alphaCutoffフィールド追加
+GltfLoaderでglTF materials JSONから透過設定を解析
+CustomPlayerRendererでメッシュごとに OpenGL ステート切り替え
+doubleSided → GL_CULL_FACE 無効
+alphaMode: MASK → GL_ALPHA_TEST + alphaCutoff
+alphaMode: BLEND →GL_BLEND
+
+VRM SpringBone 物理演算
+Verlet ベースの揺れ物シミュレーションをBoneAnimator内に実装
+VRM 0.x / 1.0 パーサー対応
